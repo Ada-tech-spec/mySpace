@@ -1,53 +1,315 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home Page</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="../css/home.css">
+    <link rel="stylesheet" href="../css/styles.css">
+  </head>
+  <body>
+    <!-- website header component -->
     <header>
-        <div>
+      <div class="marqueeContainer">
+        <marquee behavior="" direction="">
+          <span>Join us this Sunday for a Divine Encounter Service | Friday Healing Service 3PM - 6PM | Phone: +234 704 604 1085</span
+          >
+        </marquee>
+      </div>
 
-            <div class="marqueecontainer">
-                <marquee behavior="" direction="">Join us this Sunday for Devine encounter Servuice|Friday Healing Service 3PM-6PM | Phone: +234 704 604 1085 </marquee>
-            </div>
-            <div>
-                   <img src="images/logo.jpeg" alt="" height="100px">
-                   <span>Mercy of Christ Deliverance Ministries</span>
-            </div>
-            <nav>
-                <ul>
-                    <li><a href="www.database">Home</a></li>
-                    <li><a href="www.database">About G.O</a></li>
-                    <li><a href="www.database">Our Program </a></li>
-                    <li><a href="www.database">Gallery</a></li>
-                    <li><a href="www.database">Contacts</a></li>
-                </ul>
-            </nav>
-        </div> 
-
-        <div>
-
+      <div class="mainPageHeader">
+        <div class="logoContainer">
+          <img
+            src="../images/logo1.jpeg"
+            alt="websiteLogo"
+            height="50"
+          />
+          <span>Mercy Of Christ Deliverance Ministeries </span>
         </div>
 
-     
+        <nav class="navLinks">
+          <ul>
+            <a href="home.html">Home</a> 
+          <a href="About.html">About G.O</a>
+            <a href="Our Programs.html">Our Programs</a>
+            <a href="Gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+          </ul>
+        </nav>
+      </div>
+    </header>
 
-    </header
+    <!-- page main content area -->
+    <main>
+      <!-- Banner section  -->
+      <section class="homePageBanner">
+        <div class="textContent">
+          <h1>Welcome to Mercy of Christ</h1>
+          <h3>
+            Experience divine transformation and breakthrough every Sunday
+          </h3>
 
+          <!-- page btn component -->
+          <div>
+            <button class="btn">
+              <a href="learnmore.html"> Learn More </a>
+            </button>
+          </div>
+        </div>
 
+        <!-- carousel prev & next buttons -->
+        <div class="prevBtn">
+          <i class="fa fa-chevron-left"></i>
+        </div>
+        <div class="nextBtn">
+          <i class="fa fa-chevron-right"></i>
+        </div>
 
+        <!-- carousel pagination buttons -->
+        <div class="paginationContainer">
+          <div class="paginationBtn"></div>
+          <div class="paginationBtn"></div>
+          <div class="paginationBtn"></div>
+          <div class="paginationBtn"></div>
+        </div>
+      </section>
 
+      <!-- About prev section -->
+      <section class="aboutPrev">
+        <!-- section heading component -->
+        <h2 class="sectionHeading">Welcome to Mercy of Christ</h2>
 
-        <main></main>
+        <div class="textCon">
+          <p>
+            Experience divine transformation and spiritual growth at Mercy of
+            Christ Deliverance Ministries. We are committed to spreading God's
+            love and mercy to all. Under the leadership of Prophet Sunday Nweze,
+            our ministry has been a beacon of hope, healing, and deliverance to
+            many.
+          </p>
 
+          <!-- page btn component -->
+          <div>
+            <button class="btn">
 
+              <li><a href="learnaboutourg.o.html">Learn About Our G.O </a></li>
+            </button>
+          </div>
+        </div>
+      </section>
 
+      <!-- weekly services section -->
+      <section class="weeklyServices">
+        <!-- section heading component -->
+        <h2 class="sectionHeading">Weekly Services</h2>
 
-    <footer></footer>
+        <div class="gridContainer">
+          <div class="card">
+            <h2 class="cardHeading">Sunday Service</h2>
+            <p class="serviceTime">8:00 AM - 2:00 PM</p>
+            <p class="serviceEvent">Main Service</p>
+          </div>
+          <div class="card">
+            <h2 class="cardTitle"></h2>
+            <p class="serviceTime"></p>
+            <p class="serviceEvent"></p>
+          </div>
+          <div class="card">
+            <h2 class="cardTitle"></h2>
+            <p class="serviceTime"></p>
+            <p class="serviceEvent"></p>
+          </div>
+          <div class="card">
+            <h2 class="cardTitle"></h2>
+            <p class="serviceTime"></p>
+            <p class="serviceEvent"></p>
+          </div>
+          <div class="card">
+            <h2 class="cardTitle"></h2>
+            <p class="serviceTime"></p>
+            <p class="serviceEvent"></p>
+          </div>
+        </div>
+      </section>
 
+      <!-- gallery highlights -->
+      <section class="galleryHighlight">
+        <!-- section heading component -->
+        <h2 class="sectionHeading">Gallery Highlights</h2>
 
+        <div class="gridContainer">
+          <div class="gridItem">
+            <img src="../Index.htm/images/CHURCH 7.jpeg" alt="" height="150" />
+            <p>Sunday Service</p>
+          </div>
+          <div class="gridItem">
+            <img src="../Index.htm/images/CHURCH 7.jpeg" alt="" height="150" />
+            <p>Sunday Service</p>
+          </div>
+          <div class="gridItem">
+            <img src="../Index.htm/images/CHURCH 7.jpeg" alt="" height="150" />
+            <p>Sunday Service</p>
+          </div>
+          <div class="gridItem">
+            <img src="../Index.htm/images/CHURCH 7.jpeg" alt="" height="150" />
+            <p>Sunday Service</p>
+          </div>
+          <div class="gridItem">
+            <img src="../Index.htm/images/CHURCH 7.jpeg" alt="" height="150" />
+            <p>Sunday Service</p>
+          </div>
+          <div class="gridItem">
+            <img src="../Index.htm/images/CHURCH 7.jpeg" alt="" height="150" />
+            <p>Sunday Service</p>
+          </div>
+        </div>
 
+        <!-- page btn component -->
+        <div>
+          <button class="btn">
+            <a href=""> View Full Gallery </a>
+          </button>
+        </div>
+      </section>
 
-</body>
+      <!-- Support the ministry section -->
+      <section class="supportMinistry">
+        <!-- section heading component -->
+        <h2 class="sectionHeading">Support the Ministry</h2>
+        <div class="gridContainer">
+          <!-- support card 1 -->
+          <div class="card">
+            <h3 class="cardTitle">Naira Account</h3>
+
+            <div class="cardAccountArea">
+
+              <div class="cardAccountDetail">
+                <div class="accountName">Account Name</div>
+                <div class="accountNameValue">
+                  Mercy of Christ Deliverance Ministry
+                </div>
+              </div>
+
+              <div class="cardAccountDetail">
+                <div class="accountNumber">Account Number</div>
+                <div class="accountNumberValue">1022290798</div>
+              </div>
+
+              <div class="cardAccountDetail">
+                <div class="bank">Bank</div>
+                <div class="bankValue">UBA</div>
+              </div>
+
+            </div>
+          </div>
+          <!-- support card 2 -->
+          <div class="card">
+              <h3 class="cardTitle">Dollar Account</h3>
+
+            <div class="cardAccountArea">
+
+              <div class="cardAccountDetail">
+                <div class="accountName">Account Name</div>
+                <div class="accountNameValue">
+                  Mercy of Christ Deliverance Ministry
+                </div>
+              </div>
+
+              <div class="cardAccountDetail">
+                <div class="accountNumber">Account Number</div>
+                <div class="accountNumberValue">5091427496</div>
+              </div>
+              
+              <div class="cardAccountDetail">
+                <div class="bank">Bank</div>
+                <div class="bankValue">Fidelity Bank</div>
+              </div>
+      <!-- Visit us map components -->
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- website floating button components -->
+    <div class="whatsAppFloatingBtn">
+      <i class="fab fa-whatsapp"></i>
+    </div>
+
+    <div class="scrollToTopFloatingBtn">
+      <i class="fa fa-arrow-up"></i>
+    </div>
+
+    <!-- website footer component -->
+    <footer>
+      <div class="gridContainer">
+        <div>
+          <h3>About Us</h3>
+          <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+            Cupiditate, delectus.
+          </p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <nav>
+            <ul>
+              <li><a href="">Home</a></li>
+              <li><a href="">About G.O</a></li>
+              <li><a href="">Our Programs</a></li>
+              <li><a href="">Gallery</a></li>
+              <li><a href="">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+
+         <div>
+          <h3>Connect With Us</h3>
+
+          <div class="socialMediaContainer">
+            <div>
+              <a href="">
+                <i class="fab fa-facebook"></i>
+              </a>
+            </div>
+            <div>
+              <a href="">
+                <i class="fab fa-x-twitter"></i>
+              </a>
+            </div>
+            <div>
+              <a href="">
+                <i class="fab fa-instagram"></i>
+              </a>
+            </div>
+            <div>
+              <a href="">
+                <i class="fab fa-youtube"></i>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <p>Service Times:</p>
+            <ul>
+              <li>Sunday: 8:00 AM - 2:00 PM</li>
+              <li>Wednesday: 3:00 PM - 6:00 PM</li>
+              <li>Friday: 3:00 PM - 6:00 PM</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <hr />
+      <div>
+        <p>
+          &copy; 2025 Mercy of Christ Deliverance Ministries. All rights
+          reserved.
+        </p>
+      </div>
+    </footer>
+  </body>
 </html>
