@@ -1,0 +1,85 @@
+html {
+  --text-color1: rgb(86, 60, 231);
+  --text-color2: white;
+  --text-color3: grey;
+  --text-color4: black;
+}
+
+.box-container1 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.logoside {
+  margin-right: 980px;
+}
+.small {
+  font-size: small;
+}
+
+.combo {
+  display: flex;
+  flex-direction: row;
+}
+
+.box-container2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+h2 {
+  display: flex;
+  justify-content: center;
+}
+
+.flex {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.btn {
+  margin-top: 30px;
+  color: var(--text-color2);
+  background-color: var(--text-color1);
+  outline: none;
+  border: none;
+  width: 300px;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.grey {
+  display: flex;
+  color: var(--text-color3);
+  margin-right: 3px;
+}
+
+.side {
+  width: 20px;
+}
+
+.input {
+  height: 30px;
+  border-radius: 8px;
+  outline: none;
+}
+
+.blue {
+  color: var(--text-color1);
+  margin-left: 55px;
+}
+
+.blue1 {
+  color: var(--text-color1);
+}
+
+.link {
+  display: flex;
+}
+
+a {
+  color: var(--text-color3);
+}

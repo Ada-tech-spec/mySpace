@@ -96,8 +96,8 @@ a {
 }
 
 hr {
-  /* width: -0px; */
-  height: 1px;
+  width: 80%;
+  height: 0.02px;
   background-color: var(--text-color);
 }
 
